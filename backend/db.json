@@ -1,0 +1,89 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Jane Doe",
+      "email": "student@example.com",
+      "password": "$2a$10$Xm776Tf9K.L4n7wP9m6NceXU86R.K9p1BfN18.6mHqC8W2o/72qKu"
+    },
+    {
+      "id": "u_1784033198241_7fjxam70h",
+      "name": "Bharath",
+      "email": "bharathkumarbaindla@gmail.com",
+      "password": "$2a$10$BRHlmlT/AqjGPA5dW..h7uobvLD9/G6IswrVjtaRIw/fhXYHYvM7O"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "title": "Introduction to React & Modern Tooling",
+      "description": "Learn the basics of React 18, React hooks, and how Vite provides a supercharged development environment.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?q=80&w=600&auto=format&fit=crop",
+      "duration": 15,
+      "category": "React Development"
+    },
+    {
+      "id": "v2",
+      "title": "Mastering Advanced CSS Grid & Flexbox Layouts",
+      "description": "Deep dive into CSS layouts, align items like a pro, and design fully responsive grid structures from scratch.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "thumbnail": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=600&auto=format&fit=crop",
+      "duration": 15,
+      "category": "Web Styling"
+    },
+    {
+      "id": "v3",
+      "title": "Building Secure APIs with Node.js & Express",
+      "description": "Learn backend fundamentals: routing, middleware creation, JSON Web Token (JWT) auth, and data validation rules.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=600&auto=format&fit=crop",
+      "duration": 15,
+      "category": "Backend Engineering"
+    },
+    {
+      "id": "v4",
+      "title": "Web Security, Sandboxing, and Content Protection",
+      "description": "An essential guide to frontend and backend security techniques, focusing on CORS, clickjacking, and preventing piracy.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+      "thumbnail": "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=600&auto=format&fit=crop",
+      "duration": 15,
+      "category": "Web Security"
+    }
+  ],
+  "bookmarks": [
+    {
+      "id": "b1",
+      "userId": "u1",
+      "videoId": "v1",
+      "name": "Important Hook Explanation",
+      "timestamp": 4.5,
+      "createdAt": "2026-07-14T12:00:00.000Z"
+    },
+    {
+      "id": "b2",
+      "userId": "u1",
+      "videoId": "v1",
+      "name": "State Management Summary",
+      "timestamp": 11.2,
+      "createdAt": "2026-07-14T12:05:00.000Z"
+    },
+    {
+      "id": "b_1784033851789_10t2c3a5f",
+      "userId": "u_1784033198241_7fjxam70h",
+      "videoId": "v2",
+      "name": "Bookmark at 00:00",
+      "timestamp": 0,
+      "createdAt": "2026-07-14T12:57:31.790Z"
+    }
+  ],
+  "progress": [
+    {
+      "userId": "u1",
+      "videoId": "v1",
+      "timestamp": 6.8,
+      "percent": 45,
+      "updatedAt": "2026-07-14T12:05:00.000Z"
+    }
+  ]
+}
