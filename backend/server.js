@@ -70,6 +70,18 @@ function optionalAuthenticate(req, res, next) {
 
 // --- API ROUTES ---
 
+// Root route to guide users to the frontend
+app.get('/', (req, res) => {
+  res.send(`
+    <div style="font-family: system-ui, sans-serif; max-width: 500px; margin: 4rem auto; padding: 2rem; border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+      <h2 style="color: #6366f1; margin-top: 0;">EduShield Backend Service</h2>
+      <p style="color: #475569; line-height: 1.6;">The API server is running successfully on port 5000.</p>
+      <p style="color: #475569; line-height: 1.6;">To open the interactive student learning portal, please visit the frontend development server:</p>
+      <a href="http://localhost:5173/" style="display: inline-block; background: #6366f1; color: white; padding: 0.75rem 1.5rem; text-decoration: none; border-radius: 8px; font-weight: 500;">Go to Learning Portal (Port 5173)</a>
+    </div>
+  `);
+});
+
 // 1. Auth: Register
 app.post('/api/auth/register', (req, res) => {
   const { name, email, password } = req.body;
@@ -255,7 +267,11 @@ function formatTime(seconds) {
   return `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
 }
 
-// Start Server
-app.listen(PORT, () => {
-  console.log(`[Backend Server] Learning Portal Server running on port ${PORT}`);
-});
+// Start Server (only locally; Vercel serverless function uses exported app)
+if (process.env.NODE_ENV !== 'production') {
+  app.listen(PORT, () => {
+    console.log(`[Backend Server] Learning Portal Server running on port ${PORT}`);
+  });
+}
+
+module.exports = app;
